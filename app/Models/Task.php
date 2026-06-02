@@ -14,13 +14,10 @@ class Task extends Model
         'task_order', 'start_date', 'due_date', 'created_by', 'reviewed_by',
     ];
 
-    protected function casts(): array
-    {
-        return [
-            'start_date' => 'date',
-            'due_date'   => 'date',
-        ];
-    }
+    protected $casts = [
+        'start_date' => 'date',
+        'due_date'   => 'date',
+    ];
 
     public function getIsOverdueAttribute(): bool
     {

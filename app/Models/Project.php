@@ -13,13 +13,10 @@ class Project extends Model
         'name', 'description', 'start_date', 'end_date', 'status', 'created_by',
     ];
 
-    protected function casts(): array
-    {
-        return [
-            'start_date' => 'date',
-            'end_date'   => 'date',
-        ];
-    }
+    protected $casts = [
+        'start_date' => 'date',
+        'end_date'   => 'date',
+    ];
 
     public function creator()
     {

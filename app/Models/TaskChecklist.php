@@ -8,10 +8,9 @@ class TaskChecklist extends Model
 {
     protected $fillable = ['task_id', 'item_text', 'is_done'];
 
-    protected function casts(): array
-    {
-        return ['is_done' => 'boolean'];
-    }
+    protected $casts = [
+        'is_done' => 'boolean',
+    ];
 
     public function task()
     {
