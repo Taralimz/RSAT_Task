@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'title'              => 'งาน',
+    'new'                => 'งานใหม่',
+    'edit'               => 'แก้ไขงาน',
+    'description'        => 'รายละเอียด',
+    'priority'           => 'ความสำคัญ',
+    'status'             => 'สถานะ',
+    'start_date'         => 'วันเริ่มต้น',
+    'due_date'           => 'วันครบกำหนด',
+    'assignees'          => 'ผู้รับผิดชอบ',
+    'assignees_hint'     => 'กด Ctrl/Cmd เพื่อเลือกหลายคน',
+    'reviewed_by'        => 'ผู้ตรวจสอบ',
+    'checklist'          => 'รายการตรวจสอบ',
+    'checklist_placeholder' => 'รายการใหม่…',
+    'comments'           => 'ความคิดเห็น',
+    'comment_placeholder'=> 'เขียนความคิดเห็น…',
+    'attachments'        => 'ไฟล์แนบ',
+    'activity'           => 'กิจกรรม',
+    'created_by'         => 'สร้างโดย',
+    'empty'              => 'ยังไม่มีงาน',
+    'my_empty'           => 'ไม่มีงานที่ได้รับมอบหมาย',
+    'all_statuses'       => 'ทุกสถานะ',
+    'all_priorities'     => 'ทุกความสำคัญ',
+];

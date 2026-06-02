@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'title'              => 'Tasks',
+    'new'                => 'New Task',
+    'edit'               => 'Edit Task',
+    'description'        => 'Description',
+    'priority'           => 'Priority',
+    'status'             => 'Status',
+    'start_date'         => 'Start Date',
+    'due_date'           => 'Due Date',
+    'assignees'          => 'Assignees',
+    'assignees_hint'     => 'Hold Ctrl/Cmd to select multiple.',
+    'reviewed_by'        => 'Reviewed by',
+    'checklist'          => 'Checklist',
+    'checklist_placeholder' => 'New checklist item…',
+    'comments'           => 'Comments',
+    'comment_placeholder'=> 'Write a comment…',
+    'attachments'        => 'Attachments',
+    'activity'           => 'Activity',
+    'created_by'         => 'Created by',
+    'empty'              => 'No tasks yet.',
+    'my_empty'           => 'No tasks assigned to you.',
+    'all_statuses'       => 'All Statuses',
+    'all_priorities'     => 'All Priorities',
+];
